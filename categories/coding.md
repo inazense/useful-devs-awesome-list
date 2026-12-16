@@ -12,6 +12,7 @@ Herramientas para desarrollo de software, pruebas, formateo y documentación agr
 
 | Recurso | Enlace | Descripción | Visitar |
 | :--- | :--- | :--- | :---: |
+| **Health Vietnam API & MCP** | `https://github.com/healthvietnam/healthvietnam.com` | Directorio médico abierto en 15 idiomas (CC BY 4.0) con API REST OpenAPI 3.1 sin autenticación (CORS `*`), servidor Remote MCP (`https://healthvietnam.com/mcp`), 5 Agent Skills (`SKILL.md`) y 16 calculadoras clínicas gratuitas. | <a href="https://github.com/healthvietnam/healthvietnam.com" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 | **Sheety** | `https://sheety.co` | Transforma cualquier hoja de cálculo de Google Sheets en una API REST instantánea, ideal para prototipado rápido y MVPs. | <a href="https://sheety.co" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 | **Swagger Editor** | `https://editor.swagger.io` | Editor web interactivo para diseñar, validar y documentar APIs REST basadas en la especificación OpenAPI (Swagger) en formato YAML o JSON. | <a href="https://editor.swagger.io" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 
