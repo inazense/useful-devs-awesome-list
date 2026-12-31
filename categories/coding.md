@@ -63,6 +63,7 @@ Herramientas para desarrollo de software, pruebas, formateo y documentación agr
 
 | Recurso | Enlace | Descripción | Visitar |
 | :--- | :--- | :--- | :---: |
+| **12happy** | `https://www.12hpy.com/es/free-uptime-monitoring` | Servicio que vigila sitios web, APIs y servidores desde fuera y avisa cuando dejan de responder. El plan gratis incluye 50 monitores con una revisión cada 5 minutos; requiere cuenta. | <a href="https://www.12hpy.com/es/free-uptime-monitoring" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 | **Can I use...?** | `https://caniuse.com` | Base de datos de referencia para comprobar la compatibilidad de propiedades CSS, APIs HTML5 y características JavaScript en todos los navegadores actuales y antiguos. | <a href="https://caniuse.com" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 | **CodePen** | `https://codepen.io` | Plataforma social y editor en línea para diseñar, experimentar y compartir componentes web frontend en tiempo real. | <a href="https://codepen.io" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 
