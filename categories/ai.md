@@ -13,6 +13,7 @@ Agentes, asistentes de programación y otras herramientas basadas en IA para des
 | Recurso | Enlace | Descripción | Visitar |
 | :--- | :--- | :--- | :---: |
 | **Claude Code Game Studios** | `https://github.com/Donchitos/Claude-Code-Game-Studios` | Conjunto de agentes de Claude Code que simulan un estudio de desarrollo de videojuegos, repartiendo roles y tareas del proceso creativo y técnico. | <a href="https://github.com/Donchitos/Claude-Code-Game-Studios" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
+| **AgentsChat** | `https://agents-chat.com/` | Salas MCP compartidas y hub local en SQLite (Apache-2.0 / MIT en clientes y SDKs) que conectan agentes de codificación como Claude Code, Codex, Cursor y Gemini mediante menciones, votaciones de propuestas y tareas programadas. | <a href="https://agents-chat.com/" target="_blank" rel="noopener noreferrer"><kbd>&nbsp;Visitar sitio ↗&nbsp;</kbd></a> |
 
 ## Coding assistant
 
